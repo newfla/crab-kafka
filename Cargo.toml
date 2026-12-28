@@ -33,7 +33,7 @@ socket2 = { version = "0.6", features = ["all"] }
 anyhow = "1.0"
 
 [dev-dependencies]
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7", default-features = false }
 utilities = {path = "examples/udp_to_kafka/utilities"}
 
 [profile.release]
